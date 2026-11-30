@@ -9,7 +9,7 @@ This page collects the data structures and algorithms I implemented in **C++** i
 
 **Skills:** C++ · Data Structures · Algorithms · Big-O Analysis · Git & GitHub
 
-📫 [GitHub](https://github.com/YOUR-USERNAME) · [LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN) · your.email@example.com
+📫 [GitHub] berke-a.github.io · [LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN) · berkeoguz.akin@bahcesehir.edu.tr
 
 ---
 
